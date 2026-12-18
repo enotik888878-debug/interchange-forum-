@@ -1,0 +1,1 @@
+{"name":"interchange-forum","version":"1.0.0","private":true,"description":"INTERCHANGE FORUM","scripts":{"start":"node server.js"}}
